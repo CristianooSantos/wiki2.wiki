@@ -6,7 +6,7 @@
 
 ## *Docente*
 * Nome: AAA
-* "E-mail":AAA@ualg.pt
+* "E-mail": [AAA@ualg.pt](mailto:AAA@ualg.pt)
 
 ## *Objetivos*
 Esta disciplina pretende introduzir os conceitos e tecnologias essenciais respeitantes à produção e publicação de informação. (...)
@@ -19,7 +19,7 @@ Esta disciplina pretende introduzir os conceitos e tecnologias essenciais respei
 
 ## *Docente*
 * Nome: BBBB
-* "E-mail":BBBB@ualg.pt
+* "E-mail":BBB@ualg.pt [BBB@ualg.pt](mailto:BBB@ualg.pt)
 
 ## *Objetivos*
 Esta disciplina pretende introduzir os conceitos e tecnologias de programação (...)
@@ -42,7 +42,7 @@ void main(){
 
 ## *Docente*
 * Nome: CCC
-* "E-mail":CCC@ualg.pt
+* "E-mail":CCC@ualg.pt[CCC@ualg.pt](mailto:CCC@ualg.pt)
 
 ## *Objetivos*
 Esta disciplina pretende introduzir os conceitos matematicos(...)
